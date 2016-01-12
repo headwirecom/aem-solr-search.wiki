@@ -12,4 +12,4 @@ AEM Solr Search is an open source reference integration between AEM (CQ) and Apa
 
 3. Watch the demo.
 
-[![AEM Solr Search Demo(http://img.youtube.com/vi/TUhMbD4DUSU/0.jpg)](https://www.youtube.com/watch?v=TUhMbD4DUSU)
+[![http://img.youtube.com/vi/TUhMbD4DUSU/0.jpg](http://img.youtube.com/vi/TUhMbD4DUSU/0.jpg)](https://www.youtube.com/watch?v=TUhMbD4DUSU)
