@@ -14,6 +14,14 @@ AEM Solr Search is an open source reference integration between AEM (CQ) and Apa
 
 [![http://img.youtube.com/vi/TUhMbD4DUSU/0.jpg](http://img.youtube.com/vi/TUhMbD4DUSU/0.jpg)](https://www.youtube.com/watch?v=TUhMbD4DUSU)
 
+## Next Steps
+
+After completing the _Getting Started_ section, the following guides should be consulted.
+
+1. Architecture Overview
+2. Deploying AEM Solr Search
+3. Extending AEM Solr Search
+
 ## Related Projects
 
 1. [Infield Solr Indexer] (https://github.com/infielddesign/aem-id-solrindexer) - An AEM UI extension for performing indexing operations.
