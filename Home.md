@@ -2,3 +2,14 @@
 
 AEM Solr Search is an open source reference integration between AEM (CQ) and Apache Solr. It allows content authors and developers to build rapid front-end search interfaces easily.
 
+## Getting Started
+
+1. Clone this project.
+
+        $ git clone https://github.com/headwirecom/aem-solr-search.git
+
+2. Follow README.md in the project root.
+
+3. Watch the demo.
+
+[![AEM Solr Search Demo(http://img.youtube.com/vi/TUhMbD4DUSU/0.jpg)](https://www.youtube.com/watch?v=TUhMbD4DUSU)
