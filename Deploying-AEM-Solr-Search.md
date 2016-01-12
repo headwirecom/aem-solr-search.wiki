@@ -1,5 +1,7 @@
 ## Deployment Options
 
+The following architecture diagram depicts a generalized deployment of a full AEM Solr Search integration.
+
 TODO
 
 ## Local Development
