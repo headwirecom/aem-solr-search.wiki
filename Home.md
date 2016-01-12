@@ -18,7 +18,7 @@ AEM Solr Search is an open source reference integration between AEM (CQ) and Apa
 
 After completing the _Getting Started_ section, the following guides should be consulted.
 
-1. Architecture Overview
+1. [Architecture Overview](https://github.com/headwirecom/aem-solr-search/wiki/Architecture-Overview)
 2. [Deploying AEM Solr Search](https://github.com/headwirecom/aem-solr-search/wiki/Deploying-AEM-Solr-Search)
 3. Extending AEM Solr Search
 
