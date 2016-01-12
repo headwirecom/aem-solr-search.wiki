@@ -8,7 +8,7 @@ AEM Solr Search is an open source reference integration between AEM (CQ) and Apa
 
         $ git clone https://github.com/headwirecom/aem-solr-search.git
 
-2. Follow README.md in the project root.
+2. Follow [README.md](https://github.com/headwirecom/aem-solr-search/blob/master/README.md) in the project root.
 
 3. Watch the demo.
 
