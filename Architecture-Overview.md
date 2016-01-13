@@ -17,4 +17,6 @@ Lastly, AEM Solr Search is designed to integrate with an external Solr deploymen
 
 * `aemsolrsearch-quickstart` - A Maven project for running the Geometrixx sample cores using Jetty and Solr 4.9 in standalone mode. (This should not be used in production!)
 * `aemsolrsearch-docker` - Full Dockerfiles for building several different Solr images with the Geometrixx sample cores. It should be noted that this project is really intended for maintainers of the Docker images. Most users should consider doing a Docker pull from DockerHub. See [https://hub.docker.com/r/headwirecom/aemsolrsearch/](https://hub.docker.com/r/headwirecom/aemsolrsearch/)
+
+## Logical Architecture Diagram
 ![AEM Solr Search Architecture](https://raw.githubusercontent.com/headwirecom/aem-solr-search/develop/design-artifacts/aem_solr_search_architecture.png)
