@@ -37,3 +37,5 @@ TODO
 ## QA and Pre-Production Environment
 
 ## Production Environment 
+
+For your Solr deployment refer to [Taking Solr to Production](https://cwiki.apache.org/confluence/display/solr/Taking+Solr+to+Production).
