@@ -13,4 +13,8 @@ AEM Solr Search does not currently provide any indexing services as part of the 
 
 The above example provides a real-time indexing approach using Sling Eventing as well as sample Servlets that generate [SolrJSON output](https://wiki.apache.org/solr/SolJSON). It should be noted that the latter should only be used for very small document corpuses.  
 
+Lastly, AEM Solr Search is designed to integrate with an external Solr deployment configured in either standalone or SolrCloud mode. As such, it is up to you on how to deploy and scale Solr. However, as a reference, the following quickstart distributions are available for local development use:
+
+* `aemsolrsearch-quickstart` - A Maven project for running the Geometrixx sample cores using Jetty. (This should not be used in production).
+* `aemsolrsearch-docker` - Full Dockerfiles for building several different Solr images with the Geometrixx sample cores. It should be noted that this project is really intended for maintainers of the Docker images. Most users should consider to a Docker pull from DockerHub. See [https://hub.docker.com/r/headwirecom/aemsolrsearch/](https://hub.docker.com/r/headwirecom/aemsolrsearch/)
 ![AEM Solr Search Architecture](https://raw.githubusercontent.com/headwirecom/aem-solr-search/develop/design-artifacts/aem_solr_search_architecture.png)
