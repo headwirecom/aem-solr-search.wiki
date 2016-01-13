@@ -15,7 +15,7 @@ AEM Solr Search provides a Solr quickstart distribution using Maven. It is avail
 
 While this sub project is still supported for development use, it will only be maintained for Solr 4.x If you need Solr 5 support, refer to the Docker section below.
 
-It should also be noted that the quickstart distribution should only be used for local development or in conjunction with your continuous integration process. *This should not be used in production or in lower environments (i.e., dev, QA, pre-production, etc.).
+It should also be noted that the quickstart distribution should only be used for local development or in conjunction with your continuous integration process. **This should not be used in production or in lower environments** (i.e., dev, QA, pre-production, etc.).
 
 ### Docker
 
