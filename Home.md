@@ -20,7 +20,7 @@ After completing the _Getting Started_ section, the following guides should be c
 
 1. [Architecture Overview](https://github.com/headwirecom/aem-solr-search/wiki/Architecture-Overview)
 2. [Deploying AEM Solr Search](https://github.com/headwirecom/aem-solr-search/wiki/Deploying-AEM-Solr-Search)
-3. Extending AEM Solr Search
+3. [Extending AEM Solr Search](https://github.com/headwirecom/aem-solr-search/wiki/Extending-AEM-Solr-Search)
 
 ## Project Roadmap
 
