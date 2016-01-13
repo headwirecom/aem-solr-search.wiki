@@ -22,6 +22,13 @@ After completing the _Getting Started_ section, the following guides should be c
 2. [Deploying AEM Solr Search](https://github.com/headwirecom/aem-solr-search/wiki/Deploying-AEM-Solr-Search)
 3. Extending AEM Solr Search
 
+## Project Roadmap
+
+* Project Documentation (In progress)
+* Docker containers for Solr 4.x/5.x using both standalone and SolrCloud mode. (In progress)
+* SolrCloud support (In progress)
+* Allow option to preserve the indexes in the quickstart distribution
+
 ## Related Projects
 
 1. [Infield Solr Indexer] (https://github.com/infielddesign/aem-id-solrindexer) - An AEM UI extension for performing indexing operations.
