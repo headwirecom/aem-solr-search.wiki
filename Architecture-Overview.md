@@ -20,3 +20,7 @@ Lastly, AEM Solr Search is designed to integrate with an external Solr deploymen
 
 ## Logical Architecture Diagram
 ![AEM Solr Search Architecture](https://raw.githubusercontent.com/headwirecom/aem-solr-search/develop/design-artifacts/aem_solr_search_architecture.png)
+
+## Sample Reference Architecture
+
+Use Case: TODO
