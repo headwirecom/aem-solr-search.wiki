@@ -11,7 +11,7 @@ AEM Solr Search does not currently provide any indexing services as part of the 
 * `aemsolrsearch-geometrixx-media-sample` and `aemsolrsearch-geometrixx-media-sample-content`
 * `aemsolrsearch-geometrixx-sample` and `aemsolrsearch-geometrixx-sample-content`  
 
-The above example provides a real-time indexing approach using Sling Eventing as well as sample Servlets that generate [SolrJSON output](https://wiki.apache.org/solr/SolJSON). It should be noted that the latter should only be used for very small document corpuses.  
+The examples above provide a real-time indexing approach using Sling Eventing as well as sample Servlets that generate [SolrJSON output](https://wiki.apache.org/solr/SolJSON). It should be noted that the latter should only be used for very small document corpuses.  
 
 Lastly, AEM Solr Search is designed to integrate with an external Solr deployment configured in either standalone or SolrCloud mode. As such, it is up to you on how to deploy and scale Solr. However, as a reference, the following quickstart distributions are available for local development use:
 
