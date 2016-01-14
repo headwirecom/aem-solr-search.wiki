@@ -46,7 +46,7 @@ The deployment diagram below is recommended for most production deployments; how
 
 For your Solr deployment refer to [Taking Solr to Production](https://cwiki.apache.org/confluence/display/solr/Taking+Solr+to+Production).
 
-### Multi-Collection in Standalone Mode
+### Multi-Core in Standalone Mode
 The deployment diagram below is recommended if you are planning on running Solr in Standalone mode. In this model, both author and publish will have separate cores with indexing only occurring on the master. The slaves should handle all queries.
 
 ![Production deployment diagram - Solr 5 Standalone Mode](https://raw.githubusercontent.com/headwirecom/aem-solr-search/develop/design-artifacts/aem_solr_search_prod_deployment_solr5_standalone.png)
