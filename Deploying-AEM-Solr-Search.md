@@ -38,11 +38,15 @@ TODO
 
 ## Production Environment 
 
-### Solr 5 in SolrCloud Mode
+### Multi-Collection in SolrCloud Mode
 
 The deployment diagram below is recommended for most production deployments; however, the number of ZooKeeper and SolrCloud nodes may vary depending on your needs. In addition to running SolrCloud, this architecture assumes two separate collections for AEM; one for author and for publish.
 
-![Production deployment diagram](https://raw.githubusercontent.com/headwirecom/aem-solr-search/develop/design-artifacts/aem_solr_search_production_deployment.png)
-
+![Production deployment diagram - Solr 5 Cloud Mode](https://raw.githubusercontent.com/headwirecom/aem-solr-search/develop/design-artifacts/aem_solr_search_production_deployment.png)
 
 For your Solr deployment refer to [Taking Solr to Production](https://cwiki.apache.org/confluence/display/solr/Taking+Solr+to+Production).
+
+### Multi-Collection in Standalone Mode
+The deployment diagram below is recommended if you are planning on running Solr in Standalone mode. In this model, both author and publish will have separate cores with indexing only occurring on the master. The slaves should handle all queries.
+
+![Production deployment diagram - Solr 5 Standalone Mode](https://raw.githubusercontent.com/headwirecom/aem-solr-search/develop/design-artifacts/aem_solr_search_prod_deployment_solr5_standalone.png)
