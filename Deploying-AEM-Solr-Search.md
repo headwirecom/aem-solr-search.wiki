@@ -38,7 +38,9 @@ TODO
 
 ## Production Environment 
 
-The deployment diagram below is recommended for most production deployments; however, the number of ZooKeeper and SolrCloud nodes may vary depending on your needs.
+### Solr 5 in SolrCloud Mode
+
+The deployment diagram below is recommended for most production deployments; however, the number of ZooKeeper and SolrCloud nodes may vary depending on your needs. In addition to running SolrCloud, this architecture assumes two separate collections for AEM; one for author and for publish.
 
 ![Production deployment diagram](https://raw.githubusercontent.com/headwirecom/aem-solr-search/develop/design-artifacts/aem_solr_search_production_deployment.png)
 
