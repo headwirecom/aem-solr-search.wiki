@@ -38,4 +38,9 @@ TODO
 
 ## Production Environment 
 
+The deployment diagram below is recommended for most production deployments; however, the number of ZooKeeper and SolrCloud nodes may vary depending on your needs.
+
+![Production deployment diagram](https://raw.githubusercontent.com/headwirecom/aem-solr-search/develop/design-artifacts/aem_solr_search_production_deployment.png)
+
+
 For your Solr deployment refer to [Taking Solr to Production](https://cwiki.apache.org/confluence/display/solr/Taking+Solr+to+Production).
