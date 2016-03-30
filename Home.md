@@ -4,7 +4,7 @@ AEM Solr Search is an open source reference integration between AEM and Apache S
 
 # Announcements
 
-* March, 30, 2016 [AEM Solr Search 2.0.0 release](https://github.com/headwirecom/aem-solr-search/wiki/Release-Notes). 
+* March, 30, 2016 [AEM Solr Search 2.0.0 released](https://github.com/headwirecom/aem-solr-search/wiki/Release-Notes). 
 
 ## Getting Started
 
