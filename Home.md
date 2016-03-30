@@ -16,6 +16,10 @@ AEM Solr Search is an open source reference integration between AEM and Apache S
 
 3. Watch the demo.
 
+2.0.0 Video 
+[![http://img.youtube.com/vi/G8oqyMG6Mo4/0.jpg](http://img.youtube.com/vi/G8oqyMG6Mo4/0.jpg)](https://www.youtube.com/watch?v=G8oqyMG6Mo4)
+
+1.0.4 Video
 [![http://img.youtube.com/vi/TUhMbD4DUSU/0.jpg](http://img.youtube.com/vi/TUhMbD4DUSU/0.jpg)](https://www.youtube.com/watch?v=TUhMbD4DUSU)
 
 ## Next Steps
