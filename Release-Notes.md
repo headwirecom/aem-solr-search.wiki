@@ -1,4 +1,4 @@
-## [Release `2.0.0`] https://github.com/headwirecom/aem-solr-search)
+## [Release `2.0.0`](https://github.com/headwirecom/aem-solr-search)
 
 Release Date: March 30, 2016
 
