@@ -1,4 +1,4 @@
-# Release 2.0.0
+## [Release `2.0.0`] https://github.com/headwirecom/aem-solr-search)
 
 Release Date: March 30, 2016
 
@@ -13,7 +13,7 @@ Release Date: March 30, 2016
 * Other Notes
   * Deprecated Geometrixx Demo Site reference implementation
  
-# [Release `1.0.4` and earlier](https://github.com/headwirecom/aem-solr-search/tree/1.0.4)
+## [Release `1.0.4`](https://github.com/headwirecom/aem-solr-search/tree/1.0.4)
 
 * Original reference implementation
 
