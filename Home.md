@@ -24,10 +24,17 @@ After completing the _Getting Started_ section, the following guides should be c
 
 ## Project Roadmap
 
-* Project Documentation (In progress)
-* Docker containers for Solr 4.x/5.x using both standalone and SolrCloud mode. (In progress)
-* SolrCloud support (In progress)
-* Allow option to preserve the indexes in the quickstart distribution
+### 2.1.0
+
+* Surface the score and explain pseudo fields in search results component for relevancy tuning
+* Provide a generic indexing OSGi interface/abstract bundle
+* Provide a document processing framework and indexing implementation
+* Provide a new product-based reference site.
+  * Develop a Solr configuration designed around product relevancy
+
+## 2.2.0 
+
+* Redesign the client-side implementation (i.e., move away from AJAX Solr).
 
 ## Related Projects
 
