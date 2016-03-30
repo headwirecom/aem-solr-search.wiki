@@ -1,6 +1,10 @@
 # What is AEM Solr Search?
 
-AEM Solr Search is an open source reference integration between AEM (CQ) and Apache Solr. It allows content authors and developers to build rapid front-end search interfaces easily.
+AEM Solr Search is an open source reference integration between AEM and Apache Solr. It allows content authors and developers to build rapid front-end search interfaces easily.
+
+# Announcements
+
+* March, 30, 2016 AEM Solr Search 2.0.0 release 
 
 ## Getting Started
 
@@ -26,11 +30,12 @@ After completing the _Getting Started_ section, the following guides should be c
 
 ### 2.1.0
 
-* Surface the score and explain pseudo fields in search results component for relevancy tuning
+* Surface the `score` and `explain` pseudo fields in the search results component for relevancy tuning
 * Provide a generic indexing OSGi interface/abstract bundle
 * Provide a document processing framework and indexing implementation
 * Provide a new product-based reference site.
   * Develop a Solr configuration designed around product relevancy
+* Integrate other contributions from AEM Solr Search forks (TBD)
 
 ## 2.2.0 
 
