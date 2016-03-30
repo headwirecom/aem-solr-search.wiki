@@ -14,8 +14,8 @@ The examples above provide a real-time indexing approach using Sling Eventing as
 
 Lastly, AEM Solr Search is designed to integrate with an external Solr deployment configured in either standalone or SolrCloud mode. As such, it is up to you on how to deploy and scale Solr. However, as a reference, the following quickstart distributions are available for local development use:
 
-* `aemsolrsearch-quickstart` - A Maven project for running the Geometrixx sample cores using Jetty and Solr 4.9 in standalone mode. (This should not be used in production!)
-* `aemsolrsearch-vagrant` - A Vagrant project for provisioning Solr 5.x in SolrCloud mode. 
+* `aemsolrsearch-quickstart` - A Maven project for running the Geometrixx sample cores using Jetty and Solr 4.10.4 in standalone mode. (This should not be used in production!)
+* `aemsolrsearch-vagrant` - A Vagrant project for provisioning Solr 5.4.1 in SolrCloud mode. 
 
 ## Logical Architecture Diagram
 ![AEM Solr Search Architecture](https://raw.githubusercontent.com/headwirecom/aem-solr-search/develop/design-artifacts/aem_solr_search_architecture.png)
