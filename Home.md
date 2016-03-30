@@ -14,12 +14,12 @@ AEM Solr Search is an open source reference integration between AEM and Apache S
 
 2. Follow [README.md](https://github.com/headwirecom/aem-solr-search/blob/master/README.md) in the project root.
 
-3. Watch the demo.
+## Demos
 
-2.0.0 Video 
+### 2.0.0 Demo 
 [![http://img.youtube.com/vi/G8oqyMG6Mo4/0.jpg](http://img.youtube.com/vi/G8oqyMG6Mo4/0.jpg)](https://www.youtube.com/watch?v=G8oqyMG6Mo4)
 
-1.0.4 Video
+### 1.0.4 (legacy) Demo
 [![http://img.youtube.com/vi/TUhMbD4DUSU/0.jpg](http://img.youtube.com/vi/TUhMbD4DUSU/0.jpg)](https://www.youtube.com/watch?v=TUhMbD4DUSU)
 
 ## Next Steps
