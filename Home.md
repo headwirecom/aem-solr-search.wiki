@@ -22,6 +22,12 @@ AEM Solr Search is an open source reference integration between AEM and Apache S
 ### 1.0.4 (legacy) Demo
 [![http://img.youtube.com/vi/TUhMbD4DUSU/0.jpg](http://img.youtube.com/vi/TUhMbD4DUSU/0.jpg)](https://www.youtube.com/watch?v=TUhMbD4DUSU)
 
+### An Example Integration 
+
+I had the pleasure of speaking at CIRCUIT 2016 on a new architecture for indexing AEM content and external content using ActiveMQ, Apache Camel and Solr. My slides are available on [SlideShare](http://www.slideshare.net/therealgaston/consuming-external-content-and-enriching-content-with-apache-camel). The demo code for indexing both products and AEM content are available on [GitHub](https://github.com/GastonGonzalez/aem-solr-search-product-sample).
+ 
+[![http://img.youtube.com/watch?v=tLhGdStVJsg/0.jpg](http://img.youtube.com/watch?v=tLhGdStVJsg/0.jpg)](https://www.youtube.com/watch?v=tLhGdStVJsg)
+
 ## Next Steps
 
 After completing the _Getting Started_ section, the following guides should be consulted.
