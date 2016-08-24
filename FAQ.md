@@ -9,3 +9,11 @@ Here’s how it works.
 3. We make a curl request to Solr’s update request handler endpoint and stream the JSON file from step 2.
 
 This process is encapsulated in the `index-geometrixx-media-articles.sh` script that is described in the README. For ongoing indexing, you can schedule this script to run via a UNIX cron job.
+
+# Q. Is there a way to disable real-time indexing?
+
+AEM Solr Search does not provide an indexing framework as part of the core platform. However, it does provide a sample indexing implementation that works with the Geometrixx Media Site (refer to `aemsolrsearch-geometrixx-media-sample` bundle). This sample bundle uses a listener to provide real-time indexing. The listener is enabled by default, however, it can be disabled via an OSGi property. Simply set the `listener.disabled` property to `true` in the Felix Configuration console or create a run mode.
+
+# Q. Does AEM Solr Search provide support for full indexing?
+
+The core platform does not. However, the `aemsolrsearch-geometrixx-media-sample` bundle provides a sample servlet that serializes the AEM content Solr's JSON format which can be fetched by a [script](https://github.com/headwirecom/aem-solr-search/blob/master/aemsolrsearch-geometrixx-media-sample/index-geometrixx-media-articles.sh) and posted to Solr. This script is approach is only recommended for very small sites. Larger sites should consider building a custom approach that walks the site's nodes and submits indexing requests in batches.
